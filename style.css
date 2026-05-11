@@ -1,0 +1,114 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* PARALLAX */
+
+.parallax{
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+
+    height: 100vh;
+
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CAIXA CENTRALIZADA */
+
+.caixa-central{
+    background-color: rgba(255,255,255,0.9);
+
+    width: 80%;
+    max-width: 500px;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* TÍTULO */
+
+.caixa-central h1{
+    color: #222;
+}
+
+/* SEÇÃO DOS CARDS */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    padding: 50px;
+}
+
+/* CARD */
+
+.card{
+    background-color: white;
+
+    width: 250px;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+/* TÍTULO CARD */
+
+.card h2{
+    margin-bottom: 10px;
+}
+
+/* TEXTO CARD */
+
+.card p{
+    color: #555;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #222;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
